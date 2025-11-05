@@ -1,1 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bridgette Crawford Real Estate Support</title>
+    <style>
+      body {
+        margin: 0;
+        background: #f9fafb;
+        font-family: system-ui, sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+      }
+      h1 {
+        color: #1e3a8a;
+        margin-bottom: 16px;
+      }
+      .chat {
+        width: 100%;
+        max-width: 420px;
+        height: 600px;
+        box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+        border-radius: 12px;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Chat with Bridgette Crawford</h1>
+    <div class="chat">
+      <script src="https://buildmyagent.io/widget/690ac3b2fe1288edbc85b90a/widget-professional.js?widgetId=690ac3b2fe1288edbc85b90a"></script>
+    </div>
+  </body>
+</html>
 
